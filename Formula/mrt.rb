@@ -2,26 +2,26 @@
 class Mrt < Formula
   desc "Pre-release audit and ANR detection for Android and Flutter apps"
   homepage "https://github.com/NightMare8587/mrt-releases"
-  version "0.1.0"
+  version "0.1.1"
   license :cannot_represent
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/NightMare8587/mrt-releases/releases/download/v0.1.0/mrt_0.1.0_darwin_arm64.tar.gz"
-      sha256 "01ee141f7db2707cfd83f6f616f50f93db1cc9066e602c9f0a5f3600cb766dd1"
+      url "https://github.com/NightMare8587/mrt-releases/releases/download/v0.1.1/mrt_0.1.1_darwin_arm64.tar.gz"
+      sha256 "c02785a876771551e448e6ddefcdcf15e6f1a2d40e7799cfe68bad3c70560862"
     else
-      url "https://github.com/NightMare8587/mrt-releases/releases/download/v0.1.0/mrt_0.1.0_darwin_amd64.tar.gz"
-      sha256 "60ede4b4aed2c708ae797abc4305dc2b2c9d2f017ad90cdaf2734ced76ad8202"
+      url "https://github.com/NightMare8587/mrt-releases/releases/download/v0.1.1/mrt_0.1.1_darwin_amd64.tar.gz"
+      sha256 "95ef649c18e5a5732366da58146dbe2684737f067dd88e767142b4613914eb5b"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/NightMare8587/mrt-releases/releases/download/v0.1.0/mrt_0.1.0_linux_arm64.tar.gz"
-      sha256 "cb1ad0258602a75c0471c8c1afdef4969d1768d5d9de163c4e63b723cb82898c"
+      url "https://github.com/NightMare8587/mrt-releases/releases/download/v0.1.1/mrt_0.1.1_linux_arm64.tar.gz"
+      sha256 "2eb79be78b891e09317426ed3b7f85b3382596551c52dc83b81d8a16b318918a"
     else
-      url "https://github.com/NightMare8587/mrt-releases/releases/download/v0.1.0/mrt_0.1.0_linux_amd64.tar.gz"
-      sha256 "779b12f08a5652fcb866641820b9f83cc8633e10b0efdaccdfc495e5b135b65a"
+      url "https://github.com/NightMare8587/mrt-releases/releases/download/v0.1.1/mrt_0.1.1_linux_amd64.tar.gz"
+      sha256 "bfa068c793f03eaf7507c93147d2e37e4ce2346d93aa5645633a3e70bb8add19"
     end
   end
 
